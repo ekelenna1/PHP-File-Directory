@@ -1,0 +1,28 @@
+# CSE3300
+REPLACE-THIS-TEXT-WITH-YOUR-NAME-STUDENT-ID-AND-GITHUB-USERNAME
+
+REPLACE-THIS-TEXT-WITH-YOUR-PARTNERS-NAME-STUDENT-ID-AND-GITHUB-USERNAME
+
+
+
+
+
+<br><br><br><br><br><br><br><br><br>
+Rubric
+
+
+| Possible | Requirement                                                                                                   | 
+| -------- | ------------------------------------------------------------------------------------------------------------- | 
+| 4        | Users should not be able to see any files until they log in, users.txt should not be accessible to the public |          
+| 4        | User can see a list of uploaded files                                                                         |          
+| 5        | Users can open uploaded files                                                                                 |          
+| 4        | Users can delete files                                                                                        |          
+| 4        | Users can upload files, files are stored securely                                                             |          
+| 2        | Directory structure is not exposed                                                                            |          
+| 2        | User can log out                                                                                              |          
+| 4        | Code is well formatted and easy to read                                                                       |          
+ | 3        | Site follows FIEO                                                                                             |          
+ | 3        | All pages pass the W3C validator                                                                              |          
+ | 4        | Site is intuitive to use and navigate                                                                         |          
+| 1        | Site is aesthetically pleasing                                                                                |          
+| 15       | Creative Portion                                                                                              |          
