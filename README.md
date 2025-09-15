@@ -12,6 +12,11 @@ alex
 lucas
 kelenna
 
+
+For the creative portion of this group project, we decided to take the functionality a step further, providing clarity through images (.png) that corresponded to the file type, (fullpath & MIME were some of the methods used).
+
+Beyond this, we also calculated the file sizes in Kb, displaying them beside the files for a simple coherence.
+
 Icon references:
 <a href="https://www.flaticon.com/free-icons/pdf" title="pdf icons">Pdf icons created by Roman Káčerek - Flaticon</a>
 
