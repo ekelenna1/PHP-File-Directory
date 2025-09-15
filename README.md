@@ -1,11 +1,16 @@
 [![Review Assignment Due Date](https://classroom.github.com/assets/deadline-readme-button-22041afd0340ce965d47ae6ef1cefeee28c7c493a6346c4f15d667ab976d596c.svg)](https://classroom.github.com/a/2oIZGYKN)
 # CSE3300
-REPLACE-THIS-TEXT-WITH-YOUR-NAME-STUDENT-ID-AND-GITHUB-USERNAME
+Lucas Colletti - 510634 - lcoll813
 
-REPLACE-THIS-TEXT-WITH-YOUR-PARTNERS-NAME-STUDENT-ID-AND-GITHUB-USERNAME
+Kelenna Eke-Okoro - 518067 - ekelenna1 
 
 
+http://ec2-3-19-213-246.us-east-2.compute.amazonaws.com/module2-group-module2-510634-518067/login.php
 
+accepted users:
+alex
+lucas
+kelenna
 
 
 <br><br><br><br><br><br><br><br><br>
